@@ -1,0 +1,9 @@
+li a {
+    color: green;
+}
+
+body {
+    background: white url("images/foto.jpg") no-repeat;
+    background-size: cover;
+    background-position: center;
+}
